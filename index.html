@@ -1,49 +1,43 @@
-
-
-<!DOCTYPE html> <!-- Сообщает браузеру, что это современный HTML5-документ -->
-<html lang="ru"> <!-- Корневой тег страницы; основной язык — русский -->
-<head> <!-- Служебный раздел: кодировка, шрифты и подключение стилей -->
-    <meta charset="UTF-8"> <!-- Кодировка UTF-8 для отображения кириллицы -->
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- Режим совместимости для браузера Edge -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Обязательный мета-тег для корректной работы медиа-запросов на мобильных устройствах -->
-    <title>Осенний уют — Адаптивный сайт</title> <!-- Заголовок страницы во вкладке браузера -->
-    <!-- Подключаем шрифт Montserrat из Google Fonts -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Осенний уют — Адаптивный сайт</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/normalize.css"> <!-- Подключаем normalize.css до основного файла стилей -->
-    <link rel="stylesheet" href="css/style.css"> <!-- Подключаем style.css со всеми медиа-запросами -->
-</head> <!-- Конец служебного раздела -->
-<body> <!-- Начало видимой части сайта -->
-    <header class="header"> <!-- Шапка сайта: главное меню и баннер-слайдер -->
-        <!-- СЕКЦИЯ 1: Адаптивное фиксированное меню (Задания 1 и 2) -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
         <section class="section header-menu">
-            <!-- Добавлен класс menu__wrapper для адаптации меню через медиа-запросы (Задание 1) -->
             <div class="section__wrapper container menu__wrapper">
-                <!-- Кнопка меню-«гамбургер» для узких экранов <= 600px (Задание 2, код из методички) -->
                 <button class="navbar-toggler" id="navbar-toggler" type="button" aria-label="Открыть меню">
-                    <img src="img/bars-solid.svg" width="30px" alt="Меню"> <!-- Иконка bars (3 полоски) -->
+                    <img src="img/bars-solid.svg" width="30px" alt="Меню">
                 </button>
-                <div class="menu"> <!-- Левое меню (скрывается при <= 600px и открывается по клику классом .show) -->
-                    <ul class="mainmenu__list"> <!-- Flex-список пунктов; при <= 600px выстраивается в столбик (column) -->
+                <div class="menu">
+                    <ul class="mainmenu__list">
                         <li class="mainmenu__item"><a class="menu__link menu__link--arrow" href="#dress">Свитера</a></li>
                         <li class="mainmenu__item"><a class="menu__link menu__link--arrow" href="#new">Напитки</a></li>
                         <li class="mainmenu__item"><a class="menu__link menu__link--arrow" href="#sale">Подарки</a></li>
                     </ul>
                 </div>
-                <div class="logo"> <!-- Блок логотипа: при <= 992px переносится вверх через order: -1 (Задание 1) -->
+                <div class="logo">
                     <a class="logo header__logo" href="#">
                         <img src="img/logo.svg" alt="Логотип Осенний уют">
                         <span>ОСЕННИЙ УЮТ</span>
                     </a>
                 </div>
-                <div class="menu"> <!-- Правое меню (также открывается кнопкой-«гамбургером» на мобильных) -->
+                <div class="menu">
                     <ul class="mainmenu__list">
                         <li class="mainmenu__item"><a class="menu__link" href="#delivery">Оплата</a></li>
                         <li class="mainmenu__item"><a class="menu__link" href="#footer">Доставка</a></li>
                     </ul>
                 </div>
-                <div class="basket"> <!-- Блок корзины: при <= 768px поднимается к логотипу (order: -1), при <= 600px скрывается -->
+                <div class="basket">
                     <ul class="basket__list">
                         <li class="basket__item">
                             <a class="basket__link" href="#new">
@@ -60,10 +54,9 @@
             </div>
         </section>
 
-        <!-- СЕКЦИЯ 2: Баннер-слайдер (кнопки смещаются внутрь при <= 1326px, весь слайдер скрывается при <= 768px) -->
         <section class="section banner">
             <div class="container">
-                <div class="slider__wrapper"> <!-- Скрывается при max-width: 768px (Задание 1) -->
+                <div class="slider__wrapper">
                     <div class="slider__list">
                         <div class="slider__item">
                             <div class="slider__item-text">
@@ -77,7 +70,6 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Кнопки слайдера: при <= 1326px left: 0 / right: 0, при <= 768px display: none (Задание 1) -->
                     <button type="button" class="slider__button slider__button--prev" aria-label="Предыдущий слайд">
                         <img src="img/prev.svg" alt="Назад">
                     </button>
@@ -85,7 +77,7 @@
                         <img src="img/next.svg" alt="Вперёд">
                     </button>
                 </div>
-                <div class="slider__dots"> <!-- Полоски индикаторов слайдов (скрываются вместе с баннером при <= 768px) -->
+                <div class="slider__dots">
                     <span class="slider__dot"></span>
                     <span class="slider__dot slider__dot--active"></span>
                     <span class="slider__dot"></span>
@@ -95,8 +87,7 @@
         </section>
     </header>
 
-    <main> <!-- Основное содержимое сайта (секции 3–8) -->
-        <!-- СЕКЦИЯ 3: Бесплатная доставка (адаптируется шрифт и отступы на узких экранах) -->
+    <main>
         <section class="section delivery" id="delivery">
             <div class="container">
                 <h2 class="delivery__title">БЕСПЛАТНАЯ ДОСТАВКА <span>ОТ 3000₽</span></h2>
@@ -104,7 +95,6 @@
             </div>
         </section>
 
-        <!-- СЕКЦИЯ 4: Две осенние коллекции (при <= 768px выстраиваются вертикально друг под другом) -->
         <section class="section men-women">
             <div class="section__wrapper container men-women__wrapper">
                 <div class="collection__item collection__item--left">
@@ -126,7 +116,6 @@
             </div>
         </section>
 
-        <!-- СЕКЦИЯ 5: Адаптивная сетка dress (Задание 3: 4 в ряд -> 3 при 768px -> 2 при 576px -> 1 при 320px) -->
         <section class="section dress" id="dress">
             <div class="container section__wrapper dress__wrapper">
                 <div class="dress__item dress__item--grey">
@@ -164,7 +153,6 @@
             </div>
         </section>
 
-        <!-- СЕКЦИЯ 6: Осенние новинки (4 карточки -> 2 при <= 992px -> 1 при <= 576px) -->
         <section class="section new" id="new">
             <div class="container">
                 <h2 class="section__title">ОСЕННИЕ НОВИНКИ</h2>
@@ -194,7 +182,6 @@
             </div>
         </section>
 
-        <!-- СЕКЦИЯ 7: Форма подписки (на мобильных увеличена высота input и button по самостоятельному заданию) -->
         <section class="section discount">
             <div class="section__wrapper container discount__wrapper">
                 <h2 class="discount__title">ПОЛУЧАЙТЕ СКИДКИ И ПОДАРКИ</h2>
@@ -205,7 +192,6 @@
             </div>
         </section>
 
-        <!-- СЕКЦИЯ 8: Скидки до 90% (4 карточки -> 2 при <= 992px -> 1 при <= 576px) -->
         <section class="section sale" id="sale">
             <div class="container">
                 <h2 class="section__title">СКИДКИ ДО 90%</h2>
@@ -236,8 +222,7 @@
         </section>
     </main>
 
-    <footer class="footer" id="footer"> <!-- Подвал сайта (секции 9 и 10, перестраивается на планшетах и смартфонах) -->
-        <!-- СЕКЦИЯ 9: Навигация подвала -->
+    <footer class="footer" id="footer">
         <section class="section footer-nav">
             <div class="section__wrapper container footer-nav__wrapper">
                 <div class="footer__about">
@@ -286,7 +271,6 @@
             </div>
         </section>
 
-        <!-- СЕКЦИЯ 10: Нижняя строка авторских прав -->
         <section class="section copyright">
             <div class="section__wrapper container copyright__wrapper">
                 <p>Copyright &copy; 2026. Осенний уют. Все права защищены</p>
@@ -295,13 +279,12 @@
         </section>
     </footer>
 
-    <!-- Скрипт работы меню-«гамбургер» (Задание 2 — точный код из методички перед закрытием body) -->
     <script type="text/javascript">
-        const btn = document.getElementById("navbar-toggler"); // выбрать элемент кнопку-«гамбургер»
-        const menus = document.querySelectorAll(".menu"); // выбрать все блоки меню (.menu)
-        btn.addEventListener('click', () => { // когда пользователь кликнет на кнопке
-            for (let el of menus) { // перебрать все меню и к каждому
-                el.classList.toggle("show"); // применить/убрать стиль show (показать или скрыть меню)
+        const btn = document.getElementById("navbar-toggler");
+        const menus = document.querySelectorAll(".menu");
+        btn.addEventListener('click', () => {
+            for (let el of menus) {
+                el.classList.toggle("show");
             }
         });
     </script>

@@ -1,53 +1,47 @@
-/* =========================================================
-   БАЗОВЫЕ СТИЛИ (Desktop First — идём от больших экранов к меньшим)
-   ========================================================= */
 html {
-    box-sizing: border-box; /* Учитываем padding и border внутри размеров элементов */
+    box-sizing: border-box;
 }
 
 *,
 *::before,
 *::after {
-    box-sizing: inherit; /* Наследуем box-sizing: border-box */
+    box-sizing: inherit;
 }
 
 body {
-    min-width: 320px; /* Изменено с 1100px на 320px по Заданию 1, чтобы сайт сжимался под узкие смартфоны */
-    margin: 0; /* Убираем стандартные отступы браузера */
+    min-width: 320px;
+    margin: 0;
     padding: 0;
-    font-family: "Montserrat", "Arial", sans-serif; /* Базовый шрифт макета */
-    font-size: 14px; /* Базовый размер шрифта */
+    font-family: "Montserrat", "Arial", sans-serif;
+    font-size: 14px;
     line-height: 22px;
     font-weight: 400;
-    color: #3a2117; /* Тёмно-коричневый осенний цвет текста */
-    background-color: #fffaf3; /* Кремовый осенний фон страницы */
+    color: #3a2117;
+    background-color: #fffaf3;
 }
 
 a {
-    text-decoration: none; /* Убираем подчёркивание у всех ссылок */
+    text-decoration: none;
     color: inherit;
 }
 
 ul {
-    list-style: none; /* Убираем маркеры у всех списков */
+    list-style: none;
     margin: 0;
     padding: 0;
 }
 
-/* Основной центрирующий контейнер */
 .container {
     position: relative;
-    max-width: 1110px; /* Ширина рабочей области на десктопе */
-    margin: 0 auto; /* Центрируем по горизонтали */
+    max-width: 1110px;
+    margin: 0 auto;
 }
 
-/* Базовая flex-обёртка секций */
 .section__wrapper {
     display: flex;
     flex-direction: row;
 }
 
-/* Общий стиль заголовков разделов */
 .section__title {
     margin: 0 0 60px;
     text-align: center;
@@ -58,16 +52,15 @@ ul {
     color: #5c240e;
 }
 
-/* Общий стиль кнопок (минимальная высота >= 44px для удобства клика на мобильных) */
 .button {
-    display: inline-flex; /* Позволяет ровно центрировать текст кнопки по вертикали */
+    display: inline-flex;
     justify-content: center;
     align-items: center;
     width: 240px;
-    min-height: 52px; /* Кликабельная область больше 44px по самостоятельному заданию */
+    min-height: 52px;
     padding: 14px 16px;
     text-align: center;
-    background-color: #c46a2d; /* Осенний терракотовый цвет */
+    background-color: #c46a2d;
     text-transform: uppercase;
     font-size: 16px;
     font-weight: 500;
@@ -77,68 +70,64 @@ ul {
 }
 
 .button:hover {
-    background-color: #9e4818; /* Затемнение при наведении */
+    background-color: #9e4818;
 }
 
 .button:active {
-    background-color: #78320d; /* Реакция на нажатие (:active — самостоятельное задание) */
+    background-color: #78320d;
 }
 
 .button--center {
-    display: flex; /* Для центрирования через margin: auto */
+    display: flex;
     margin: 55px auto 0;
 }
 
 .button--small {
-    width: 80px; /* Ширина >= 44px */
-    min-height: 44px; /* Высота >= 44px */
+    width: 80px;
+    min-height: 44px;
     padding: 8px 0;
     font-size: 20px;
 }
 
-/* =========================================================
-   ШАПКА И ГЛАВНОЕ МЕНЮ (Секция 1)
-   ========================================================= */
 .header {
-    min-height: 700px; /* Полная высота шапки с баннером на десктопе */
+    min-height: 700px;
     background-color: #f9efe1;
 }
 
 .header-menu {
-    min-height: 90px; /* Высота панели главного меню */
-    position: fixed; /* Меню закреплено вверху экрана */
+    min-height: 90px;
+    position: fixed;
     width: 100%;
     top: 0;
     left: 0;
-    z-index: 100; /* Поверх всех остальных элементов страницы */
+    z-index: 100;
     background-color: #f9efe1;
     border-bottom: 1px solid #e6cfb3;
 }
 
 .menu__wrapper {
     min-height: 90px;
-    justify-content: space-between; /* Разводим меню, логотип и корзину по ширине */
+    justify-content: space-between;
     align-items: center;
 }
 
-/* Кнопка-«гамбургер» скрыта на десктопе (Задание 2, код из методички) */
 .navbar-toggler {
-    display: none; /* Появится только при max-width: 600px */
-    min-width: 44px; /* Минимальный размер 44x44px для удобного нажатия пальцем */
+    display: none;
+    min-width: 44px;
     min-height: 44px;
     padding: 6px;
-    background-color: #f2dfc4; /* Тёплый осенний фон кнопки */
-    border: 1px solid #c46a2d; /* Тонкая терракотовая рамка */
+    background-color: #f2dfc4;
+    border: 1px solid #c46a2d;
     border-radius: 4px;
     cursor: pointer;
 }
 
 .navbar-toggler:hover {
-    background-color: #e6c69c; /* Подсветка при наведении */
+    background-color: #e6c69c;
 }
 
 .navbar-toggler:active {
-    background-color: #d6a76e; /* Псевдокласс :active при клике */
+    background-color: #d6a76e;
 }
 
 .mainmenu__list,
@@ -155,11 +144,10 @@ ul {
     margin-right: 0;
 }
 
-/* Задание 1 (п. 11): вертикальные padding: 15px 0 увеличивают область клика до >= 44px (14px + 15px + 15px = 44px) */
 .menu__link {
-    display: inline-block; /* Нужен, чтобы вертикальные padding работали корректно */
-    padding: 15px 6px; /* Область нажатия минимум 44px по высоте (рис. 124) */
-    min-width: 44px; /* Минимальная ширина кликабельной зоны 44px */
+    display: inline-block;
+    padding: 15px 6px;
+    min-width: 44px;
     font-size: 14px;
     line-height: 14px;
     font-weight: 500;
@@ -167,15 +155,15 @@ ul {
 }
 
 .menu__link:visited {
-    color: #5c3322; /* Цвет посещённой ссылки */
+    color: #5c3322;
 }
 
 .menu__link:hover {
-    color: #b85320; /* Осенний акцент при наведении */
+    color: #b85320;
 }
 
 .menu__link:active {
-    color: #7a2d0d; /* Псевдокласс :active при нажатии */
+    color: #7a2d0d;
 }
 
 .menu__link--arrow::after {
@@ -188,7 +176,7 @@ ul {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    min-height: 44px; /* Удобная кликабельная область логотипа */
+    min-height: 44px;
     font-size: 22px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -196,7 +184,7 @@ ul {
 }
 
 .header__logo:active {
-    opacity: 0.75; /* Псевдокласс :active на логотипе */
+    opacity: 0.75;
 }
 
 .basket__item {
@@ -211,7 +199,7 @@ ul {
     display: inline-flex;
     justify-content: center;
     align-items: center;
-    min-width: 44px; /* Область клика >= 44x44px */
+    min-width: 44px;
     min-height: 44px;
 }
 
@@ -220,19 +208,16 @@ ul {
 }
 
 .basket__link:active {
-    opacity: 0.6; /* Псевдокласс :active для кнопок корзины */
+    opacity: 0.6;
 }
 
-/* =========================================================
-   БАННЕР-СЛАЙДЕР (Секция 2)
-   ========================================================= */
 .banner {
-    padding-top: 90px; /* Отступ под фиксированное меню */
+    padding-top: 90px;
     padding-bottom: 50px;
 }
 
 .slider__wrapper {
-    position: relative; /* База для абсолютных кнопок слайдера */
+    position: relative;
 }
 
 .slider__item {
@@ -240,7 +225,7 @@ ul {
     padding-top: 120px;
     justify-content: space-between;
     min-height: 540px;
-    background: url("../img/i.webp") no-repeat 74% center / 315px auto; /* Фоновое фото i.webp */
+    background: url("../img/i.webp") no-repeat 74% center / 315px auto;
 }
 
 .slider__text {
@@ -284,7 +269,7 @@ ul {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    min-width: 44px; /* Размер >= 44x44px */
+    min-width: 44px;
     min-height: 44px;
     display: flex;
     justify-content: center;
@@ -295,11 +280,11 @@ ul {
 }
 
 .slider__button--prev {
-    left: -100px; /* На широком экране (> 1326px) вынесена за пределы контейнера */
+    left: -100px;
 }
 
 .slider__button--next {
-    right: -100px; /* На широком экране (> 1326px) вынесена за пределы контейнера */
+    right: -100px;
 }
 
 .slider__button:hover {
@@ -307,7 +292,7 @@ ul {
 }
 
 .slider__button:active {
-    opacity: 0.45; /* Псевдокласс :active на стрелках слайдера */
+    opacity: 0.45;
 }
 
 .slider__dots {
@@ -327,9 +312,6 @@ ul {
     background-color: #c46a2d;
 }
 
-/* =========================================================
-   СЕКЦИЯ 3: Бесплатная доставка (delivery)
-   ========================================================= */
 .delivery {
     padding: 70px 0 65px;
     background-color: #3e1e11;
@@ -356,9 +338,6 @@ ul {
     color: #f0d7ba;
 }
 
-/* =========================================================
-   СЕКЦИЯ 4: Две осенние коллекции (men-women)
-   ========================================================= */
 .men-women {
     background: linear-gradient(to right, #f9efe1 50%, #f1dfc6 50%);
 }
@@ -402,20 +381,17 @@ ul {
     flex-shrink: 0;
 }
 
-/* =========================================================
-   СЕКЦИЯ 5: Сетка категорий dress (адаптируется в Задании 3)
-   ========================================================= */
 .dress {
     background-color: #fffaf3;
 }
 
 .dress__wrapper {
-    flex-wrap: wrap; /* Позволяет плиткам переноситься на новые строки */
+    flex-wrap: wrap;
 }
 
 .dress__item {
     position: relative;
-    width: 277px; /* Фиксированная ширина на десктопе (> 1110px); далее переходит на % */
+    width: 277px;
     height: 236px;
     text-align: right;
     overflow: hidden;
@@ -455,9 +431,6 @@ ul {
     background-color: #e6c69c;
 }
 
-/* =========================================================
-   СЕКЦИИ 6 и 8: Новые модели (new) и Скидки (sale)
-   ========================================================= */
 .new,
 .sale {
     padding: 95px 0 90px;
@@ -467,7 +440,7 @@ ul {
 .catalog__list {
     display: flex;
     justify-content: space-between;
-    flex-wrap: wrap; /* Разрешаем перенос карточек на планшетах и смартфонах */
+    flex-wrap: wrap;
     gap: 24px 20px;
 }
 
@@ -508,9 +481,6 @@ ul {
     color: #c46a2d;
 }
 
-/* =========================================================
-   СЕКЦИЯ 7: Подписка на скидки и подарки (discount)
-   ========================================================= */
 .discount {
     padding: 65px 0;
     background-color: #3e1e11;
@@ -538,7 +508,7 @@ ul {
 
 .discount__input {
     width: 255px;
-    min-height: 48px; /* Удобная высота поля ввода (>= 44px) */
+    min-height: 48px;
     padding: 12px 18px;
     border: none;
     background-color: #faf2e6;
@@ -548,14 +518,11 @@ ul {
 
 .discount__btn {
     width: 185px;
-    min-height: 48px; /* Удобная высота кнопки (>= 44px) */
+    min-height: 48px;
     padding: 12px 16px;
     font-size: 14px;
 }
 
-/* =========================================================
-   СЕКЦИИ 9 и 10: Подвал (footer-nav и copyright)
-   ========================================================= */
 .footer-nav {
     padding: 70px 0 65px;
     background-color: #3e1e11;
@@ -584,7 +551,7 @@ ul {
 }
 
 .footer__logo:active {
-    opacity: 0.75; /* Псевдокласс :active */
+    opacity: 0.75;
 }
 
 .footer__text {
@@ -607,10 +574,9 @@ ul {
     margin-bottom: 2px;
 }
 
-/* Увеличенная кликабельная область ссылок подвала (>= 44px по самостоятельному заданию) */
 .footer__list a {
     display: inline-block;
-    padding: 11px 4px; /* 22px line-height + 11px + 11px = 44px */
+    padding: 11px 4px;
     min-width: 44px;
     font-size: 14px;
     color: #e6d2ba;
@@ -622,7 +588,7 @@ ul {
 }
 
 .footer__list a:active {
-    color: #c46a2d; /* Псевдокласс :active */
+    color: #c46a2d;
 }
 
 .copyright {
@@ -644,7 +610,7 @@ ul {
 
 .copyright a {
     display: inline-block;
-    padding: 11px 4px; /* Кликабельная область >= 44px */
+    padding: 11px 4px;
 }
 
 .copyright a:hover {
@@ -653,74 +619,67 @@ ul {
 }
 
 .copyright a:active {
-    color: #7a2d0d; /* Псевдокласс :active */
+    color: #7a2d0d;
 }
 
-/* =========================================================
-   МЕДИА-ЗАПРОСЫ (ПОДХОД DESKTOP FIRST: от 1326px до 320px)
-   ========================================================= */
-
-/* Контрольная точка 1326px (Задание 1): убираем выход кнопок слайдера за пределы экрана, чтобы не было горизонтального скролла */
 @media (max-width: 1326px) {
     .slider__button--prev {
-        left: 0; /* Смещаем кнопку «назад» внутрь контейнера (код из методички) */
+        left: 0;
     }
 
     .slider__button--next {
-        right: 0; /* Смещаем кнопку «вперёд» внутрь контейнера (код из методички) */
+        right: 0;
     }
 }
 
-/* Контрольная точка 1110px (Задания 1 и 3): гибкий контейнер и относительная ширина плиток dress */
 @media (max-width: 1110px) {
     .container {
-        width: auto; /* Снимаем жёсткую ширину и добавляем боковые поля (код из методички) */
+        width: auto;
         padding: 0 30px;
     }
 
     .dress__wrapper {
-        padding: 0; /* Чтобы сетка 4x2 ровно распределялась по ширине */
+        padding: 0;
     }
 
     .dress__item {
-        width: 25%; /* Задание 3: меняем ширину с 277px на 25%, чтобы в ряд оставалось 4 блока (рис. 129) */
+        width: 25%;
     }
 
     .slider__item {
-        padding-left: 50px; /* Отступ от левой стрелки слайдера, смещённой внутрь */
-        padding-right: 50px; /* Отступ от правой стрелки слайдера */
+        padding-left: 50px;
+        padding-right: 50px;
         background-position: 68% center;
         background-size: 270px auto;
     }
 
     .card {
-        width: calc(25% - 15px); /* 4 карточки плавно сжимаются пропорционально ширине экрана */
+        width: calc(25% - 15px);
     }
 
     .footer-nav__wrapper {
-        flex-wrap: wrap; /* Разрешаем перенос колонок подвала */
+        flex-wrap: wrap;
     }
 }
 
-/* Контрольная точка 992px (Задание 1 и самостоятельная адаптация планшетов) */
 @media (max-width: 992px) {
     .menu__wrapper {
-        flex-wrap: wrap; /* Разрешаем перенос элементов шапки на 2 строки (код из методички, рис. 122) */
+        flex-wrap: wrap;
         padding-top: 8px;
         padding-bottom: 8px;
     }
 
     .logo {
-        order: -1; /* Переносим логотип в самое начало шапки на верхнюю строку (код из методички) */
-        width: 100%; /* Логотип занимает всю верхнюю строку */
+        order: -1;
+        width: 100%;
     }
 
     .banner {
-        padding-top: 135px; /* Увеличиваем отступ баннера под двухстрочное фиксированное меню */
+        padding-top: 135px;
     }
 
     .slider__big-text {
-        font-size: 40px; /* Уменьшаем крупный заголовок слайдера под планшет */
+        font-size: 40px;
         line-height: 48px;
     }
 
@@ -731,22 +690,20 @@ ul {
     }
 
     .card {
-        width: calc(50% - 10px); /* На планшетах перестраиваем карточки каталога по 2 в ряд */
+        width: calc(50% - 10px);
     }
 
     .discount__wrapper {
-        flex-direction: column; /* Заголовок и форма подписки встают друг под другом */
+        flex-direction: column;
         text-align: center;
     }
 
     .footer__about {
-        width: 100%; /* Описание магазина занимает всю верхнюю ширину подвала */
+        width: 100%;
     }
 }
 
-/* Контрольная точка 768px (Задания 1 и 3 — важно размещать ПОСЛЕ медиа-запроса 992px!) */
 @media (max-width: 768px) {
-    /* Задание 1: на экранах <= 768px полностью скрываем баннер и его кнопки (код из методички) */
     .slider__wrapper {
         display: none;
     }
@@ -760,27 +717,25 @@ ul {
     }
 
     .header {
-        min-height: 112px; /* Минимальная высота шапки под двухстрочное меню без баннера (базово 90px в методичке) */
+        min-height: 112px;
     }
 
     .banner {
-        padding: 0; /* Убираем пустые отступы скрытого баннера */
+        padding: 0;
     }
 
-    /* Задание 1 (п. 9): поднимаем корзину вверх на одну строку с логотипом (рис. 123) */
     .logo {
-        order: -1; /* Логотип остаётся слева сверху */
-        width: 70%; /* Освобождаем справа 30% ширины для корзины (код из методички) */
+        order: -1;
+        width: 70%;
     }
 
     .basket {
-        order: -1; /* Поднимаем корзину вверх в первую строку (код из методички) */
-        text-align: right; /* Выравниваем корзину по правому краю */
+        order: -1;
+        text-align: right;
     }
 
-    /* Адаптация секции коллекций men-women: колонки становятся друг под другом */
     .men-women {
-        background: none; /* Убираем горизонтальное деление фона 50/50 */
+        background: none;
     }
 
     .men-women__wrapper {
@@ -789,7 +744,7 @@ ul {
     }
 
     .collection__item {
-        width: 100%; /* Каждая коллекция занимает 100% ширины */
+        width: 100%;
         padding: 36px 30px 0 30px;
     }
 
@@ -801,14 +756,13 @@ ul {
         background-color: #f1dfc6;
     }
 
-    /* Задание 3: в секции dress выстраиваем по 3 блока в ряд (код из методички) */
     .dress__item {
-        width: 33.33%; /* 3 блока в ряд (в методичке 33%) */
+        width: 33.33%;
     }
 
     .new,
     .sale {
-        padding: 60px 0; /* Сокращаем вертикальные отступы на небольших экранах */
+        padding: 60px 0;
     }
 
     .section__title {
@@ -818,42 +772,38 @@ ul {
     }
 
     .footer__col {
-        width: 45%; /* По 2 колонки ссылок в ряд в подвале */
+        width: 45%;
     }
 
     .copyright__wrapper {
-        flex-direction: column; /* Строка копирайта и политика приватности в столбик */
+        flex-direction: column;
         text-align: center;
     }
 }
 
-/* Контрольная точка 600px (Задания 1 и 2 — обязательно ПОСЛЕ 768px!): скрываем меню/корзину, показываем «гамбургер» */
 @media (max-width: 600px) {
     .header {
-        min-height: 90px; /* На узких экранах меню сворачивается в 1 компактную строку высотой 90px */
+        min-height: 90px;
     }
 
     .logo {
-        width: auto; /* Логотип занимает ровно свою ширину слева от кнопки-«гамбургера» (рис. 127) */
+        width: auto;
     }
 
     .header__logo {
         font-size: 18px;
     }
 
-    /* Скрываем корзину и пункты меню; задаём им width: 100% для вертикального раскрытия (код из методички) */
     .basket,
     .menu {
         display: none;
         width: 100%;
     }
 
-    /* Показываем кнопку-«гамбургер» (Задание 2, рис. 127) */
     .navbar-toggler {
         display: block;
     }
 
-    /* Когда меню открыто, списки пунктов выстраиваются вертикально в столбик (Задание 2, рис. 128б) */
     .mainmenu__list {
         flex-direction: column;
         align-items: flex-start;
@@ -865,45 +815,41 @@ ul {
     }
 
     .menu__link {
-        width: 100%; /* На телефоне ссылка кликабельна по всей ширине строки */
+        width: 100%;
     }
 
-    /* Самостоятельное задание (п. 4): увеличиваем размеры и высоту элементов формы на мобильных устройствах */
     .discount__form {
-        flex-direction: column; /* Поле ввода и кнопка друг под другом */
+        flex-direction: column;
         width: 100%;
         gap: 14px;
     }
 
     .discount__input {
-        width: 100%; /* Поле ввода на всю ширину экрана */
-        height: 56px; /* Увеличенная высота поля ввода для удобного ввода с телефона */
-        font-size: 16px; /* Крупный читаемый шрифт */
+        width: 100%;
+        height: 56px;
+        font-size: 16px;
     }
 
     .discount__btn {
-        width: 100%; /* Кнопка подписки на всю ширину */
-        min-height: 56px; /* Увеличенная высота кнопки */
+        width: 100%;
+        min-height: 56px;
         font-size: 16px;
     }
 }
 
-/* ВАЖНО (Задание 2): класс .show добавляется СТРОГО ПОСЛЕ медиа-запросов меню, чтобы перекрыть display: none */
 .show {
-    display: block; /* Показывает скрытые блоки .menu при клике по кнопке-«гамбургеру» (код из методички) */
+    display: block;
 }
 
-/* Контрольная точка 576px (Задание 3 и адаптация смартфонов) */
 @media (max-width: 576px) {
     .container {
-        padding: 0 15px; /* Уменьшаем боковые поля на маленьких экранах */
+        padding: 0 15px;
     }
 
     .dress__wrapper {
         padding: 0;
     }
 
-    /* Задание 3: на контрольной точке 576px в секции dress встаёт по 2 блока в ряд */
     .dress__item {
         width: 50%;
     }
@@ -933,7 +879,7 @@ ul {
     }
 
     .collection__item {
-        flex-direction: column; /* Текст и фото коллекции в столбик */
+        flex-direction: column;
         align-items: flex-start;
         padding: 30px 15px;
     }
@@ -948,7 +894,7 @@ ul {
     }
 
     .card {
-        width: 100%; /* По 1 карточке товара в ряд на узких смартфонах */
+        width: 100%;
     }
 
     .discount__title {
@@ -957,23 +903,22 @@ ul {
     }
 
     .button--center {
-        width: 100%; /* Кнопка «Все модели» растягивается на всю ширину */
+        width: 100%;
     }
 
     .footer__col {
-        width: 100%; /* Колонки подвала выстраиваются в один столбец */
+        width: 100%;
     }
 }
 
-/* Контрольная точка 320px (Задание 3): один блок в ряд в секции dress */
 @media (max-width: 320px) {
     .header__logo {
-        font-size: 15px; /* Компактный логотип, чтобы свободно помещался рядом с «гамбургером» на 320px */
+        font-size: 15px;
         letter-spacing: 1px;
         gap: 8px;
     }
 
     .dress__item {
-        width: 100%; /* Задание 3: при ширине 320px в ряд встаёт ровно один блок */
+        width: 100%;
     }
 }
